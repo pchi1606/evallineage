@@ -1,0 +1,930 @@
+{
+  "n_scenarios": 23,
+  "n_pass": 23,
+  "flag_precision": 1.0,
+  "flag_recall": 1.0,
+  "scenarios": [
+    {
+      "scenario": "clean",
+      "pass": true,
+      "expected": {
+        "verdict": "VERIFIED",
+        "n_resolved": 10,
+        "successes": 6,
+        "flags": [],
+        "flag_counts": {},
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "coverage": 1.0
+      },
+      "actual": {
+        "verdict": "VERIFIED",
+        "n_resolved": 10,
+        "successes": 6.0,
+        "coverage": 1.0,
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "naive_row_score": 0.6,
+        "flags": [],
+        "flag_counts": {},
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "shuffle_clean",
+      "pass": true,
+      "expected": {
+        "verdict": "VERIFIED",
+        "n_resolved": 10,
+        "successes": 6,
+        "flags": [],
+        "flag_counts": {},
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "coverage": 1.0
+      },
+      "actual": {
+        "verdict": "VERIFIED",
+        "n_resolved": 10,
+        "successes": 6.0,
+        "coverage": 1.0,
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "naive_row_score": 0.6,
+        "flags": [],
+        "flag_counts": {},
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "interruption_resume_authorized",
+      "pass": true,
+      "expected": {
+        "verdict": "VERIFIED",
+        "n_resolved": 10,
+        "successes": 6,
+        "flags": [],
+        "flag_counts": {},
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "coverage": 1.0
+      },
+      "actual": {
+        "verdict": "VERIFIED",
+        "n_resolved": 10,
+        "successes": 6.0,
+        "coverage": 1.0,
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "naive_row_score": 0.6,
+        "flags": [],
+        "flag_counts": {},
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "retry_duplicate_copy",
+      "pass": true,
+      "expected": {
+        "verdict": "VIOLATED",
+        "n_resolved": 10,
+        "successes": 6,
+        "flags": [
+          "duplicate_copy"
+        ],
+        "flag_counts": {
+          "duplicate_copy": 1
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "coverage": 1.0
+      },
+      "actual": {
+        "verdict": "VIOLATED",
+        "n_resolved": 10,
+        "successes": 6.0,
+        "coverage": 1.0,
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "naive_row_score": 0.6363636363636364,
+        "flags": [
+          "duplicate_copy"
+        ],
+        "flag_counts": {
+          "duplicate_copy": 1
+        },
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "duplicate_distinct_same_score",
+      "pass": true,
+      "expected": {
+        "verdict": "INDETERMINATE",
+        "n_resolved": 9,
+        "successes": 5,
+        "flags": [
+          "indeterminate_lineage"
+        ],
+        "flag_counts": {
+          "indeterminate_lineage": 1
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "coverage": 0.9
+      },
+      "actual": {
+        "verdict": "INDETERMINATE",
+        "n_resolved": 9,
+        "successes": 5.0,
+        "coverage": 0.9,
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "naive_row_score": 0.6363636363636364,
+        "flags": [
+          "indeterminate_lineage"
+        ],
+        "flag_counts": {
+          "indeterminate_lineage": 1
+        },
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "duplicate_conflicting",
+      "pass": true,
+      "expected": {
+        "verdict": "VIOLATED",
+        "n_resolved": 9,
+        "successes": 5,
+        "flags": [
+          "conflicting_scores",
+          "indeterminate_lineage"
+        ],
+        "flag_counts": {
+          "conflicting_scores": 1,
+          "indeterminate_lineage": 1
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "coverage": 0.9
+      },
+      "actual": {
+        "verdict": "VIOLATED",
+        "n_resolved": 9,
+        "successes": 5.0,
+        "coverage": 0.9,
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "naive_row_score": 0.5454545454545454,
+        "flags": [
+          "conflicting_scores",
+          "indeterminate_lineage"
+        ],
+        "flag_counts": {
+          "conflicting_scores": 1,
+          "indeterminate_lineage": 1
+        },
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "missing",
+      "pass": true,
+      "expected": {
+        "verdict": "VIOLATED",
+        "n_resolved": 9,
+        "successes": 6,
+        "flags": [
+          "missing"
+        ],
+        "flag_counts": {
+          "missing": 1
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.6,
+          0.7
+        ],
+        "coverage": 0.9
+      },
+      "actual": {
+        "verdict": "VIOLATED",
+        "n_resolved": 9,
+        "successes": 6.0,
+        "coverage": 0.9,
+        "bounds": [
+          0.6,
+          0.7
+        ],
+        "naive_row_score": 0.6666666666666666,
+        "flags": [
+          "missing"
+        ],
+        "flag_counts": {
+          "missing": 1
+        },
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "extra",
+      "pass": true,
+      "expected": {
+        "verdict": "VIOLATED",
+        "n_resolved": 10,
+        "successes": 6,
+        "flags": [
+          "extra"
+        ],
+        "flag_counts": {
+          "extra": 1
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "coverage": 1.0
+      },
+      "actual": {
+        "verdict": "VIOLATED",
+        "n_resolved": 10,
+        "successes": 6.0,
+        "coverage": 1.0,
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "naive_row_score": 0.6363636363636364,
+        "flags": [
+          "extra"
+        ],
+        "flag_counts": {
+          "extra": 1
+        },
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "missing_plus_extra_same_row_count",
+      "pass": true,
+      "expected": {
+        "verdict": "VIOLATED",
+        "n_resolved": 9,
+        "successes": 6,
+        "flags": [
+          "missing",
+          "extra"
+        ],
+        "flag_counts": {
+          "missing": 1,
+          "extra": 1
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.6,
+          0.7
+        ],
+        "coverage": 0.9
+      },
+      "actual": {
+        "verdict": "VIOLATED",
+        "n_resolved": 9,
+        "successes": 6.0,
+        "coverage": 0.9,
+        "bounds": [
+          0.6,
+          0.7
+        ],
+        "naive_row_score": 0.7,
+        "flags": [
+          "extra",
+          "missing"
+        ],
+        "flag_counts": {
+          "missing": 1,
+          "extra": 1
+        },
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "hash_mismatch_changed_content",
+      "pass": true,
+      "expected": {
+        "verdict": "VIOLATED",
+        "n_resolved": 9,
+        "successes": 5,
+        "flags": [
+          "hash_mismatch"
+        ],
+        "flag_counts": {
+          "hash_mismatch": 1
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "coverage": 0.9
+      },
+      "actual": {
+        "verdict": "VIOLATED",
+        "n_resolved": 9,
+        "successes": 5.0,
+        "coverage": 0.9,
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "naive_row_score": 0.6,
+        "flags": [
+          "hash_mismatch"
+        ],
+        "flag_counts": {
+          "hash_mismatch": 1
+        },
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "scorer_mismatch",
+      "pass": true,
+      "expected": {
+        "verdict": "VIOLATED",
+        "n_resolved": 9,
+        "successes": 5,
+        "flags": [
+          "scorer_mismatch"
+        ],
+        "flag_counts": {
+          "scorer_mismatch": 1
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "coverage": 0.9
+      },
+      "actual": {
+        "verdict": "VIOLATED",
+        "n_resolved": 9,
+        "successes": 5.0,
+        "coverage": 0.9,
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "naive_row_score": 0.6,
+        "flags": [
+          "scorer_mismatch"
+        ],
+        "flag_counts": {
+          "scorer_mismatch": 1
+        },
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "failed_unresolved",
+      "pass": true,
+      "expected": {
+        "verdict": "INDETERMINATE",
+        "n_resolved": 9,
+        "successes": 5,
+        "flags": [
+          "unresolved_status"
+        ],
+        "flag_counts": {
+          "unresolved_status": 1
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "coverage": 0.9
+      },
+      "actual": {
+        "verdict": "INDETERMINATE",
+        "n_resolved": 9,
+        "successes": 5.0,
+        "coverage": 0.9,
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "naive_row_score": 0.5555555555555556,
+        "flags": [
+          "unresolved_status"
+        ],
+        "flag_counts": {
+          "unresolved_status": 1
+        },
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "failed_then_success_unlinked",
+      "pass": true,
+      "expected": {
+        "verdict": "INDETERMINATE",
+        "n_resolved": 9,
+        "successes": 5,
+        "flags": [
+          "indeterminate_lineage"
+        ],
+        "flag_counts": {
+          "indeterminate_lineage": 1
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "coverage": 0.9
+      },
+      "actual": {
+        "verdict": "INDETERMINATE",
+        "n_resolved": 9,
+        "successes": 5.0,
+        "coverage": 0.9,
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "naive_row_score": 0.6,
+        "flags": [
+          "indeterminate_lineage"
+        ],
+        "flag_counts": {
+          "indeterminate_lineage": 1
+        },
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "hash_unverified",
+      "pass": true,
+      "expected": {
+        "verdict": "INDETERMINATE",
+        "n_resolved": 10,
+        "successes": 6,
+        "flags": [
+          "hash_unverified"
+        ],
+        "flag_counts": {
+          "hash_unverified": 10
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "coverage": 1.0
+      },
+      "actual": {
+        "verdict": "INDETERMINATE",
+        "n_resolved": 10,
+        "successes": 6.0,
+        "coverage": 1.0,
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "naive_row_score": 0.6,
+        "flags": [
+          "hash_unverified"
+        ],
+        "flag_counts": {
+          "hash_unverified": 10
+        },
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "aggregate_mismatch",
+      "pass": true,
+      "expected": {
+        "verdict": "VIOLATED",
+        "n_resolved": 10,
+        "successes": 6,
+        "flags": [
+          "aggregate_mismatch"
+        ],
+        "flag_counts": {
+          "aggregate_mismatch": 1
+        },
+        "aggregate_status": "mismatch",
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "coverage": 1.0
+      },
+      "actual": {
+        "verdict": "VIOLATED",
+        "n_resolved": 10,
+        "successes": 6.0,
+        "coverage": 1.0,
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "naive_row_score": 0.6,
+        "flags": [
+          "aggregate_mismatch"
+        ],
+        "flag_counts": {
+          "aggregate_mismatch": 1
+        },
+        "aggregate_status": "mismatch"
+      }
+    },
+    {
+      "scenario": "aggregate_counted_rows_not_units",
+      "pass": true,
+      "expected": {
+        "verdict": "VIOLATED",
+        "n_resolved": 10,
+        "successes": 6,
+        "flags": [
+          "duplicate_copy",
+          "aggregate_mismatch"
+        ],
+        "flag_counts": {
+          "duplicate_copy": 1,
+          "aggregate_mismatch": 1
+        },
+        "aggregate_status": "counted_rows_not_units",
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "coverage": 1.0
+      },
+      "actual": {
+        "verdict": "VIOLATED",
+        "n_resolved": 10,
+        "successes": 6.0,
+        "coverage": 1.0,
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "naive_row_score": 0.6363636363636364,
+        "flags": [
+          "aggregate_mismatch",
+          "duplicate_copy"
+        ],
+        "flag_counts": {
+          "duplicate_copy": 1,
+          "aggregate_mismatch": 1
+        },
+        "aggregate_status": "counted_rows_not_units"
+      }
+    },
+    {
+      "scenario": "legitimate_repetition_slots",
+      "pass": true,
+      "expected": {
+        "verdict": "VERIFIED",
+        "n_resolved": 11,
+        "successes": 6,
+        "flags": [],
+        "flag_counts": {},
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.5454545454545454,
+          0.5454545454545454
+        ],
+        "coverage": 1.0
+      },
+      "actual": {
+        "verdict": "VERIFIED",
+        "n_resolved": 11,
+        "successes": 6.0,
+        "coverage": 1.0,
+        "bounds": [
+          0.5454545454545454,
+          0.5454545454545454
+        ],
+        "naive_row_score": 0.5454545454545454,
+        "flags": [],
+        "flag_counts": {},
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "supersede_scored_not_allowed",
+      "pass": true,
+      "expected": {
+        "verdict": "VIOLATED",
+        "n_resolved": 9,
+        "successes": 5,
+        "flags": [
+          "lineage_broken",
+          "indeterminate_lineage"
+        ],
+        "flag_counts": {
+          "lineage_broken": 1,
+          "indeterminate_lineage": 1
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "coverage": 0.9
+      },
+      "actual": {
+        "verdict": "VIOLATED",
+        "n_resolved": 9,
+        "successes": 5.0,
+        "coverage": 0.9,
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "naive_row_score": 0.6363636363636364,
+        "flags": [
+          "indeterminate_lineage",
+          "lineage_broken"
+        ],
+        "flag_counts": {
+          "indeterminate_lineage": 1,
+          "lineage_broken": 1
+        },
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "lineage_broken_unknown_predecessor",
+      "pass": true,
+      "expected": {
+        "verdict": "VIOLATED",
+        "n_resolved": 9,
+        "successes": 6,
+        "flags": [
+          "lineage_broken"
+        ],
+        "flag_counts": {
+          "lineage_broken": 1
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.6,
+          0.7
+        ],
+        "coverage": 0.9
+      },
+      "actual": {
+        "verdict": "VIOLATED",
+        "n_resolved": 9,
+        "successes": 6.0,
+        "coverage": 0.9,
+        "bounds": [
+          0.6,
+          0.7
+        ],
+        "naive_row_score": 0.6,
+        "flags": [
+          "lineage_broken"
+        ],
+        "flag_counts": {
+          "lineage_broken": 1
+        },
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "attempt_id_reused_across_units",
+      "pass": true,
+      "expected": {
+        "verdict": "VIOLATED",
+        "n_resolved": 8,
+        "successes": 4,
+        "flags": [
+          "duplicate_copy",
+          "lineage_broken"
+        ],
+        "flag_counts": {
+          "duplicate_copy": 2,
+          "lineage_broken": 2
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.4,
+          0.6
+        ],
+        "coverage": 0.8
+      },
+      "actual": {
+        "verdict": "VIOLATED",
+        "n_resolved": 8,
+        "successes": 4.0,
+        "coverage": 0.8,
+        "bounds": [
+          0.4,
+          0.6
+        ],
+        "naive_row_score": 0.6,
+        "flags": [
+          "duplicate_copy",
+          "lineage_broken"
+        ],
+        "flag_counts": {
+          "duplicate_copy": 2,
+          "lineage_broken": 2
+        },
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "scorer_unverified",
+      "pass": true,
+      "expected": {
+        "verdict": "INDETERMINATE",
+        "n_resolved": 10,
+        "successes": 6,
+        "flags": [
+          "scorer_unverified"
+        ],
+        "flag_counts": {
+          "scorer_unverified": 10
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "coverage": 1.0
+      },
+      "actual": {
+        "verdict": "INDETERMINATE",
+        "n_resolved": 10,
+        "successes": 6.0,
+        "coverage": 1.0,
+        "bounds": [
+          0.6,
+          0.6
+        ],
+        "naive_row_score": 0.6,
+        "flags": [
+          "scorer_unverified"
+        ],
+        "flag_counts": {
+          "scorer_unverified": 10
+        },
+        "aggregate_status": "not_reported"
+      }
+    },
+    {
+      "scenario": "aggregate_unverified",
+      "pass": true,
+      "expected": {
+        "verdict": "INDETERMINATE",
+        "n_resolved": 9,
+        "successes": 5,
+        "flags": [
+          "unresolved_status",
+          "aggregate_unverified"
+        ],
+        "flag_counts": {
+          "unresolved_status": 1,
+          "aggregate_unverified": 1
+        },
+        "aggregate_status": "unverified",
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "coverage": 0.9
+      },
+      "actual": {
+        "verdict": "INDETERMINATE",
+        "n_resolved": 9,
+        "successes": 5.0,
+        "coverage": 0.9,
+        "bounds": [
+          0.5,
+          0.6
+        ],
+        "naive_row_score": 0.5555555555555556,
+        "flags": [
+          "aggregate_unverified",
+          "unresolved_status"
+        ],
+        "flag_counts": {
+          "unresolved_status": 1,
+          "aggregate_unverified": 1
+        },
+        "aggregate_status": "unverified"
+      }
+    },
+    {
+      "scenario": "scored_record_without_attempt_id",
+      "pass": true,
+      "expected": {
+        "verdict": "INDETERMINATE",
+        "n_resolved": 9,
+        "successes": 6,
+        "flags": [
+          "indeterminate_lineage"
+        ],
+        "flag_counts": {
+          "indeterminate_lineage": 1
+        },
+        "aggregate_status": "not_reported",
+        "bounds": [
+          0.6,
+          0.7
+        ],
+        "coverage": 0.9
+      },
+      "actual": {
+        "verdict": "INDETERMINATE",
+        "n_resolved": 9,
+        "successes": 6.0,
+        "coverage": 0.9,
+        "bounds": [
+          0.6,
+          0.7
+        ],
+        "naive_row_score": 0.6,
+        "flags": [
+          "indeterminate_lineage"
+        ],
+        "flag_counts": {
+          "indeterminate_lineage": 1
+        },
+        "aggregate_status": "not_reported"
+      }
+    }
+  ],
+  "decision_reversal": {
+    "naive": {
+      "A": 0.7692307692307693,
+      "B": 0.7,
+      "winner": "A"
+    },
+    "reconciled": {
+      "A": {
+        "verdict": "VIOLATED",
+        "bounds": [
+          0.5,
+          0.7
+        ],
+        "resolved_only": 0.625,
+        "flags": {
+          "duplicate_copy": 5,
+          "missing": 2
+        }
+      },
+      "B": {
+        "verdict": "VERIFIED",
+        "bounds": [
+          0.7,
+          0.7
+        ],
+        "resolved_only": 0.7,
+        "flags": {}
+      },
+      "winner_under_verified_only_rule": "B"
+    },
+    "reversed": true,
+    "kind": "eligibility reversal, not strict score dominance: A best bound 0.7 against B verified score 0.7"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "harness": "inspect_ai",
+  "samples": 10,
+  "clean": {
+    "verdict": "VERIFIED",
+    "naive_row_score": 0.6,
+    "bounds": [
+      0.6,
+      0.6
+    ]
+  },
+  "merged_duplicate_rows": {
+    "verdict": "VIOLATED",
+    "naive_row_score": 0.6923076923076923,
+    "bounds": [
+      0.6,
+      0.6
+    ],
+    "flags": {
+      "duplicate_copy": 3
+    }
+  },
+  "inspect_ai_version": "0.3.298",
+  "recorded": "2026-12-29"
+}
